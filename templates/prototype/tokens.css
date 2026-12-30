@@ -1,0 +1,47 @@
+/* 项目覆写层：Tone 语义变量的唯一来源是 vendor/tone/tone-runtime.css。
+   这里只保留本项目的换肤覆写，不重复定义 Tone 已有变量。 */
+
+:root {
+  color-scheme: light;
+}
+
+/* 驾驶舱：app.js 在驾驶舱路由同时给页面根与 html 设置 data-mode="cockpit"，
+   因此挂在 body 下的 Portal 弹层也能继承深色语义。 */
+[data-mode="cockpit"],
+html[data-mode="cockpit"] {
+  color-scheme: dark;
+
+  --tone-bg: #07111f;
+  --tone-bg-stage: #081625;
+  --tone-bg-surface: #0d1b2e;
+  --tone-bg-card: #0d1b2e;
+  --tone-bg-sidebar: #081625;
+  --tone-bg-recessed: #091625;
+  --tone-bg-subtle: #12243a;
+  --tone-bg-muted: rgba(150, 190, 230, 0.08);
+  --tone-bg-elevated: #17304b;
+  --tone-bg-popover: #12243a;
+  --tone-bg-input: #091625;
+  --tone-bg-hover: rgba(150, 190, 230, 0.1);
+  --tone-bg-selected: rgba(76, 201, 240, 0.16);
+  --tone-bg-active: rgba(76, 201, 240, 0.2);
+
+  --tone-ink: #eef6ff;
+  --tone-ink-secondary: #b8cbe0;
+  --tone-ink-muted: #8ca8c4;
+  --tone-ink-faint: #6f8da9;
+
+  --tone-border: rgba(150, 190, 230, 0.2);
+  --tone-border-subtle: rgba(150, 190, 230, 0.16);
+  --tone-border-strong: rgba(150, 190, 230, 0.34);
+  --tone-accent: #4cc9f0;
+
+  --tone-chart-1: #4cc9f0;
+  --tone-chart-2: #4ade80;
+  --tone-chart-3: #fbbf24;
+  --tone-chart-4: #a78bfa;
+  --tone-chart-5: #fb7185;
+  --tone-chart-6: #38bdf8;
+  --tone-chart-7: #94a3b8;
+  --tone-chart-8: #f97316;
+}

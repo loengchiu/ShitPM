@@ -1,0 +1,38 @@
+{
+  "profile_name": "prd-page-centric-v3",
+  "description": "PRD 页面写作轻量硬约束摘要",
+  "metrics": {
+    "functional_requirements_scope_keywords": [
+      "功能需求"
+    ]
+  },
+  "constraints": {
+    "forbidden_expressions": [
+      "按配置",
+      "按规范",
+      "同常规",
+      "待补充",
+      "需支持",
+      "需考虑",
+      "详见原型",
+      "待定",
+      "按业务规则",
+      "具体数值见",
+      "用于承载",
+      "用于支撑",
+      "方便用户",
+      "避免用户",
+      "符合操作",
+      "TBD",
+      "TODO",
+      "规则 ID",
+      "验证包位置",
+      "对应规则",
+      "所属对象：",
+      "只读承接",
+      "本节不重复",
+      "本试点",
+      "见待确认事项"
+    ]
+  }
+}

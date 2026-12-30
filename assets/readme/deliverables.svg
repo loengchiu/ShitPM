@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="600" viewBox="0 0 1200 600"
+     role="img" aria-labelledby="deliv-title deliv-desc">
+  <title id="deliv-title">ShitPM output/ 五大交付物总览</title>
+  <desc id="deliv-desc">展示项目文件夹 output/ 目录下的五大交付物，包含 align/align.md 需求对齐稿、design/ 唯一设计底稿、verification/ 真实数字算例表、prd/ 评审用 PRD 以及 prototype/ 可点原型与旁挂标注（含根目录 notes.todo.md），并列出每项装什么内容和给谁看。</desc>
+
+  <!-- Outer rounded canvas -->
+  <rect x="1" y="1" width="1198" height="598" rx="20" fill="#F6F7F9" stroke="#DCE1E8" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="52" y="56"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="30" font-weight="800" fill="#09090B">跑完会拿到什么</text>
+  <text x="52" y="90"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="19" fill="#525B6C">每份产物各管一摊、各有人看，改需求时只更新真实受影响的部分</text>
+
+  <!-- Top-right directory pill -->
+  <rect x="822" y="28" width="326" height="38" rx="19" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.2"/>
+  <circle cx="844" cy="47" r="5" fill="#066FD1"/>
+  <text x="858" y="53"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="18" font-weight="600" fill="#3F3F46">全部收在项目目录</text>
+  <text x="1012" y="53"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="18" font-weight="700" fill="#066FD1">output/</text>
+
+  <!-- Top Row: 1. align + 2. design -->
+  <!-- Card 1: align/align.md -->
+  <g transform="translate(52 118)">
+    <rect x="0" y="0" width="380" height="196" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="14" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="5.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+
+    <text x="22" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">需求对齐稿</text>
+    <rect x="196" y="22" width="162" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="277" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#475569">align/align.md</text>
+
+    <circle cx="28" cy="84" r="3.5" fill="#94A3B8"/>
+    <text x="42" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">目标、范围与边界约定</text>
+
+    <circle cx="28" cy="116" r="3.5" fill="#94A3B8"/>
+    <text x="42" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">已对齐事实与待拍板项</text>
+
+    <!-- Reader footer -->
+    <line x1="22" y1="144" x2="358" y2="144" stroke="#EEF1F5" stroke-width="1"/>
+    <rect x="22" y="154" width="234" height="28" rx="6" fill="#F4F5F7"/>
+    <text x="139" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">产品经理 · 需求方 · 老板</text>
+  </g>
+
+  <!-- Card 2: design/ -->
+  <g transform="translate(456 118)">
+    <rect x="0" y="0" width="692" height="196" rx="14" fill="#FFFFFF" stroke="#C7D2E0" stroke-width="1.6"/>
+    <rect x="44" y="0" width="68" height="4" rx="2" fill="#066FD1"/>
+    <circle cx="28" cy="0" r="14" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="5.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+
+    <text x="22" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">唯一设计底稿</text>
+    <rect x="172" y="22" width="102" height="28" rx="6" fill="#EAF3FC"/>
+    <text x="223" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#066FD1">design/</text>
+    <rect x="520" y="22" width="150" height="28" rx="6" fill="#EAF3FC"/>
+    <text x="595" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#066FD1">下游唯一来源</text>
+
+    <!-- 2-column sub-items -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18">
+      <!-- Left sub-column -->
+      <circle cx="28" cy="76" r="3.5" fill="#066FD1"/>
+      <text x="40" y="82" font-weight="700" fill="#09090B">设计地图.md</text>
+      <text x="158" y="82" fill="#525B6C">一页总览，10 分钟</text>
+
+      <circle cx="28" cy="106" r="3.5" fill="#066FD1"/>
+      <text x="40" y="112" font-weight="700" fill="#09090B">系统级基线/</text>
+      <text x="158" y="112" fill="#525B6C">对象、术语、权限</text>
+
+      <circle cx="28" cy="136" r="3.5" fill="#066FD1"/>
+      <text x="40" y="142" font-weight="700" fill="#09090B">跨模块契约/</text>
+      <text x="158" y="142" fill="#525B6C">跨模块与外部交接</text>
+
+      <!-- Right sub-column -->
+      <circle cx="366" cy="76" r="3.5" fill="#1A7E64"/>
+      <text x="378" y="82" font-weight="700" fill="#09090B">模块设计/</text>
+      <text x="478" y="82" fill="#525B6C">流程、页面与字段</text>
+
+      <circle cx="366" cy="106" r="3.5" fill="#B87700"/>
+      <text x="378" y="112" font-weight="700" fill="#09090B">体验指南/</text>
+      <text x="478" y="112" fill="#525B6C">配色与页面布局</text>
+    </g>
+
+    <!-- Reader footer -->
+    <line x1="22" y1="150" x2="670" y2="150" stroke="#EEF1F5" stroke-width="1"/>
+    <rect x="22" y="158" width="320" height="28" rx="6" fill="#F4F5F7"/>
+    <text x="182" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">全员 · 研发 · 测试 · 设计与前端</text>
+  </g>
+
+  <!-- Bottom Row: 3. verification + 4. prd + 5. prototype -->
+  <!-- Card 3: verification/ -->
+  <g transform="translate(52 338)">
+    <rect x="0" y="0" width="308" height="194" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="14" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="5.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+
+    <text x="20" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">算例表</text>
+    <rect x="132" y="22" width="156" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="210" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#475569">verification/</text>
+
+    <circle cx="26" cy="82" r="3.5" fill="#B87700"/>
+    <text x="40" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">算钱与复杂流转按需生成</text>
+
+    <circle cx="26" cy="116" r="3.5" fill="#B87700"/>
+    <text x="40" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">真实数字，30 秒可验算</text>
+
+    <line x1="20" y1="146" x2="288" y2="146" stroke="#EEF1F5" stroke-width="1"/>
+    <rect x="20" y="155" width="146" height="28" rx="6" fill="#F4F5F7"/>
+    <text x="93" y="175" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">财务 · 测试</text>
+  </g>
+
+  <!-- Card 4: prd/ -->
+  <g transform="translate(380 338)">
+    <rect x="0" y="0" width="308" height="194" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="14" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="5.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+
+    <text x="20" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">评审用 PRD</text>
+    <rect x="208" y="22" width="80" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="248" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#475569">prd/</text>
+
+    <circle cx="26" cy="82" r="3.5" fill="#1A7E64"/>
+    <text x="40" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">单文件、分模块与增量</text>
+
+    <circle cx="26" cy="116" r="3.5" fill="#1A7E64"/>
+    <text x="40" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#3F3F46">流程图内嵌，口径齐全</text>
+
+    <line x1="20" y1="146" x2="288" y2="146" stroke="#EEF1F5" stroke-width="1"/>
+    <rect x="20" y="155" width="146" height="28" rx="6" fill="#F4F5F7"/>
+    <text x="93" y="175" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">研发 · 测试</text>
+  </g>
+
+  <!-- Card 5: prototype/ (Spotlight, notes.todo.md explicitly at root!) -->
+  <g transform="translate(708 338)">
+    <rect x="0" y="0" width="440" height="194" rx="14" fill="#FFFFFF" stroke="#066FD1" stroke-width="1.8"/>
+    <circle cx="28" cy="0" r="14" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="5.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+
+    <text x="20" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">可点原型与标注</text>
+    <rect x="292" y="22" width="128" height="28" rx="6" fill="#EAF3FC"/>
+    <text x="356" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#066FD1">prototype/</text>
+
+    <!-- Exact directory placement: 原型工具.bat, mark/notes.md, notes.todo.md (root!) -->
+    <g font-size="18">
+      <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700" fill="#09090B">原型工具.bat</text>
+      <text x="184" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#525B6C">双击预览或发在线链接</text>
+
+      <text x="20" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#066FD1">mark/notes.md</text>
+      <text x="184" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#525B6C">旁挂标注，移走即演示版</text>
+
+      <text x="20" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" fill="#475569">notes.todo.md</text>
+      <text x="184" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#525B6C">根目录待人工补齐标注</text>
+    </g>
+
+    <line x1="20" y1="146" x2="420" y2="146" stroke="#EEF1F5" stroke-width="1"/>
+    <rect x="20" y="155" width="212" height="28" rx="6" fill="#F4F5F7"/>
+    <text x="126" y="175" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">老板 · 研发 · 测试</text>
+    <text x="420" y="175" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#066FD1">Tone UI 浅色规范</text>
+  </g>
+
+  <!-- Bottom note strip -->
+  <circle cx="64" cy="564" r="5" fill="#B87700"/>
+  <text x="78" y="570"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="18" fill="#3F3F46">每次独立审查另留按 P0 / P1 / P2 排列的独立审查缺陷表</text>
+
+  <circle cx="628" cy="564" r="5" fill="#1A7E64"/>
+  <text x="642" y="570"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="18" fill="#3F3F46">有待拍板项时可导出业主待确认清单给需求方</text>
+</svg>

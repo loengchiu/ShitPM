@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="390" viewBox="0 0 1200 390"
+     role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">ShitPM 5 步工作闭环</title>
+  <desc id="wf-desc">理清需求、设计底稿、按需并行生成 PRD/原型/标注、独立审查与局部改稿 5 步闭环，需求变更自动回到设计底稿并只更新受影响部分。</desc>
+
+  <!-- Outer rounded canvas -->
+  <rect x="1" y="1" width="1198" height="388" rx="20" fill="#F6F7F9" stroke="#DCE1E8" stroke-width="2"/>
+
+  <!-- Title row -->
+  <text x="52" y="56"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="30" font-weight="800" fill="#09090B">5 步闭环，从需求材料到评审交付</text>
+
+  <!-- Passive status pill -->
+  <rect x="854" y="28" width="294" height="38" rx="19" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.2"/>
+  <circle cx="876" cy="47" r="5" fill="#1A7E64"/>
+  <text x="890" y="53"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="18" font-weight="600" fill="#3F3F46">随时查进度：spm-start</text>
+
+  <!-- Connectors between steps (y = 188) -->
+  <path d="M252 188 L269 188" stroke="#066FD1" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="274,188 265,182 265,194" fill="#066FD1"/>
+
+  <path d="M476 188 L493 188" stroke="#066FD1" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="498,188 489,182 489,194" fill="#066FD1"/>
+
+  <path d="M700 188 L717 188" stroke="#066FD1" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="722,188 713,182 713,194" fill="#066FD1"/>
+
+  <path d="M924 188 L941 188" stroke="#066FD1" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="946,188 937,182 937,194" fill="#066FD1"/>
+
+  <!-- Step 1: 理清需求 -->
+  <g transform="translate(52 96)">
+    <rect x="0" y="0" width="200" height="184" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="15" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+
+    <text x="20" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">理清需求</text>
+    <rect x="20" y="58" width="136" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="88" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#475569">spm-design</text>
+
+    <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">对齐目标与范围</text>
+    <text x="20" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">待拍板项先挂起</text>
+  </g>
+
+  <!-- Step 2: 设计底稿 -->
+  <g transform="translate(276 96)">
+    <rect x="0" y="0" width="200" height="184" rx="14" fill="#FFFFFF" stroke="#C7D2E0" stroke-width="1.5"/>
+    <circle cx="28" cy="0" r="15" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+
+    <text x="20" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">设计底稿</text>
+    <rect x="20" y="58" width="136" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="88" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#475569">spm-design</text>
+
+    <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">唯一事实与算例</text>
+    <text x="20" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">脚本先查死路误配</text>
+  </g>
+
+  <!-- Step 3: 按需生成 (Spotlight parallel deliverables) -->
+  <g transform="translate(500 96)">
+    <rect x="0" y="0" width="200" height="184" rx="14" fill="#FFFFFF" stroke="#066FD1" stroke-width="1.8"/>
+    <circle cx="28" cy="0" r="15" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+
+    <text x="20" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">按需生成</text>
+    <rect x="20" y="51" width="126" height="26" rx="6" fill="#EAF3FC"/>
+    <text x="83" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#066FD1">spm-build</text>
+
+    <!-- Parallel independent output chips (uniform 26px height) -->
+    <rect x="20" y="85" width="160" height="26" rx="6" fill="#F4F5F7"/>
+    <text x="100" y="104" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#27272A">评审用 PRD</text>
+
+    <rect x="20" y="116" width="160" height="26" rx="6" fill="#F4F5F7"/>
+    <text x="100" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#27272A">可点原型</text>
+
+    <rect x="20" y="147" width="160" height="26" rx="6" fill="#EAF3FC"/>
+    <text x="100" y="166" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#066FD1">旁挂标注</text>
+  </g>
+
+  <!-- Step 4: 独立审查 -->
+  <g transform="translate(724 96)">
+    <rect x="0" y="0" width="200" height="184" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="15" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+
+    <text x="20" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">独立审查</text>
+    <rect x="20" y="58" width="136" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="88" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#475569">spm-review</text>
+
+    <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">只读分离盲审</text>
+    <text x="20" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">P0/P1 清零结束</text>
+  </g>
+
+  <!-- Step 5: 局部改稿 -->
+  <g transform="translate(948 96)">
+    <rect x="0" y="0" width="200" height="184" rx="14" fill="#FFFFFF" stroke="#D7DCE4" stroke-width="1.3"/>
+    <circle cx="28" cy="0" r="15" fill="#066FD1" stroke="#F6F7F9" stroke-width="3"/>
+    <text x="28" y="6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">5</text>
+
+    <text x="20" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#09090B">局部改稿</text>
+    <rect x="20" y="58" width="108" height="28" rx="6" fill="#F1F4F9"/>
+    <text x="74" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#475569">spm-fix</text>
+
+    <text x="20" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">先改设计底稿</text>
+    <text x="20" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#525B6C">只重刷受影响处</text>
+  </g>
+
+  <!-- Bottom return loop arc: Step 5 -> Step 2 -->
+  <path d="M1048 280 L1048 314 Q1048 330 1032 330 L392 330 Q376 330 376 314 L376 286"
+        fill="none" stroke="#B87700" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="376,282 370,292 382,292" fill="#B87700"/>
+
+  <!-- Centered label pill on the return arc -->
+  <rect x="444" y="311" width="536" height="38" rx="19" fill="#FEF5E7" stroke="#EBC885" stroke-width="1.3"/>
+  <text x="712" y="336" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+        font-size="18" font-weight="600" fill="#8A5700">改需求先改底稿 · 自动标记受影响处 · 纯改文案跳过下游</text>
+</svg>

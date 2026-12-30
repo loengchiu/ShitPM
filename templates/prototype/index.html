@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>原型</title>
+  <link rel="icon" href="./public/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./vendor/tone/fonts/tone-fonts-cjk-misans.css" />
+  <link rel="stylesheet" href="./vendor/tone/tone-runtime.css" />
+  <link rel="stylesheet" href="./tokens.css" />
+  <link rel="stylesheet" href="./mark/mark.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    (function () {
+      if (window.location.protocol !== "file:") return;
+      var app = document.getElementById("app");
+      if (!app) return;
+      var box = document.createElement("div");
+      box.className = "file-warning";
+      var title = document.createElement("h1");
+      title.textContent = "这个原型不能直接双击打开";
+      var hint = document.createElement("p");
+      hint.textContent = "浏览器会拦截本地页面模块，直接打开会只看到空白页。";
+      var action = document.createElement("p");
+      action.textContent = "请双击同目录的 原型工具.bat，选择 1. 本地预览，浏览器会自动打开正确地址。";
+      var fallback = document.createElement("p");
+      fallback.textContent = "如果窗口没有自动打开，请手动访问预览窗口里显示的本地地址。";
+      box.appendChild(title);
+      box.appendChild(hint);
+      box.appendChild(action);
+      box.appendChild(fallback);
+      app.appendChild(box);
+    })();
+  </script>
+  <!-- 常驻 Tone 运行时。其余场景包 tone-dashboard.js / tone-mobile.js / tone-portal.js 按需加载。 -->
+  <script src="./vendor/tone/tone-core.js"></script>
+  <script src="./vendor/tone/tone-workbench.js"></script>
+  <script type="module" src="./src/app.js"></script>
+  <script src="./mark/mark.js" defer></script>
+</body>
+</html>
